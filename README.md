@@ -78,4 +78,4 @@ output/
 - Only test domains in-scope. Respect rate limits and safe-harbor guidance.
 - httpx is used with conservative thread counts by default; adjust `-threads` in modules/http_probe.py if you understand the implications.
 - Use an identifiable User-Agent in probing if required by your program's policy.
-```
+
