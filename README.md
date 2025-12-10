@@ -33,9 +33,9 @@ Prepare a newline-separated `domains.txt` file containing root domains (no leadi
 
 
 ```
-mbos.cloud
-mbos.mercedes-benz.com
-dvb.corpinter.net
+example.com
+testdomain.local
+mycompany.internal
 ```
 
 
